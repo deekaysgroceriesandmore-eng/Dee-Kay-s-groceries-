@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dee Kay’s Groceries & More</title>
+  < meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f7f7f7;
+      color:#333;
+    }
+    header {
+      background:green;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+    .btn {
+      display:inline-block;
+      margin-top:15px;
+      padding:15px 25px;
+      background:#0b8f2a;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      font-weight:bold;
+    }
+    section {
+      padding:25px;
+      background:white;
+      margin:15px;
+      border-radius:8px;
+    }
+    footer {
+      text-align:center;
+      padding:15px;
+      background:#222;
+      color:white;
+    }
+    .whatsapp-float {
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25d366;
+      color:white;
+      padding:15px 18px;
+      border-radius:50%;
+      font-size:20px;
+      text-decoration:none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Dee Kay’s Groceries & More</h1>
+  <p>Your one-stop shop for fresh food & groceries in Benin City</p>
+  <a class="btn" href="https://wa.me/2348060616464">Order on WhatsApp</a>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    At Dee Kay’s Groceries & More, we provide fresh food items and quality groceries for homes and businesses.
+    We believe shopping for food should be easy, affordable, and stress-free.
+  </p>
+</section>
+
+<section>
+  <h2>What We Sell</h2>
+  <ul>
+    <li>Foodstuffs (rice, beans, garri, yam, etc.)</li>
+    <li>Fresh fruits & vegetables</li>
+    <li>Meat, fish & poultry</li>
+    <li>Cooking ingredients & spices</li>
+    <li>Beverages</li>
+    <li>Household groceries</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Delivery</h2>
+  <p>We deliver within Benin City and nearby areas. Fast service, fair prices, and reliable delivery.</p>
+</section>
+
+<section>
+  <h2>Contact & Orders</h2>
+  <p>Location: Benin City</p>
+  <p>WhatsApp: 08060616464</p>
+  <a class="btn" href="https://wa.me/2348060616464">Order Now</a>
+</section>
+
+<footer>
+  <p>&copy; 2026 Dee Kay’s Groceries & More</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/2348060616464">💬</a>
+
+</body>
+</html>
